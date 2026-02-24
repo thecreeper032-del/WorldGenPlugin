@@ -1,0 +1,27 @@
+# ============================================
+#   WorldGenPlugin - Helden 2 MC Projekt
+#   Paper 1.21.11
+# ============================================
+
+worldgen:
+  # Welche Welt bekommt den Custom WorldGen?
+  target-world: "world"
+
+  # Diamant-Chance pro Chunk (0.0 - 1.0)  →  0.10 = 10%
+  diamond-chance: 0.10
+  diamond-veins: 3
+  diamond-vein-size: 4
+  diamond-min-y: -64
+  diamond-max-y: 16
+
+# ============================================
+#   Helden-2 Regeln
+# ============================================
+rules:
+  disable-villagers: true
+  block-nether: true
+  ban-netherite: true
+
+  nether-blocked-message:   "§c✗ Der Nether ist gesperrt! (Helden-2 Regeln)"
+  netherite-banned-message: "§c✗ Netherite ist verboten! (Helden-2 Regeln)"
+  villager-blocked-message: "§7[WorldGen] Villager sind deaktiviert."

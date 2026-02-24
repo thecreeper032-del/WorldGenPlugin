@@ -1,0 +1,23 @@
+name: WorldGenPlugin
+version: 1.0.0
+main: de.worldgen.plugin.WorldGenPlugin
+api-version: "1.21"
+author: Helden2-Dev
+description: >
+  Custom WorldGen fuer das Helden-2 MC Projekt (Paper 1.21.11).
+  10% Diamant-Spawn | Villager disabled | Netherite banned | Nether blocked.
+
+commands:
+  wg:
+    description: WorldGen Plugin Verwaltung
+    usage: /wg <status|reload|help>
+    permission: worldgen.admin
+  testdia:
+    description: Spawnt Testdiamanten unter dir (OP)
+    usage: /testdia [anzahl]
+    permission: worldgen.admin
+
+permissions:
+  worldgen.admin:
+    description: Zugriff auf alle WorldGen-Befehle
+    default: op
